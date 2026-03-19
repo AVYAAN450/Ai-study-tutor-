@@ -1,0 +1,8 @@
+{
+  "name": "AI Study Tutor",
+  "description": "A 24/7 intelligent AI teacher that helps students learn, practice, understand concepts, and prepare for exams.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
